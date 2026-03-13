@@ -1,0 +1,32 @@
+[
+{
+  "directory": "D:/computer thinking and practicie/C++learning/systemtest/build",
+  "command": "d:\\mingw64\\bin\\g++.exe  @CMakeFiles/System.dir/includes_CXX.rsp -g -o CMakeFiles\\System.dir\\src\\system.cpp.obj -c \"D:\\computer thinking and practicie\\C++learning\\systemtest\\src\\system.cpp\"",
+  "file": "D:/computer thinking and practicie/C++learning/systemtest/src/system.cpp",
+  "output": "CMakeFiles/System.dir/src/system.cpp.obj"
+},
+{
+  "directory": "D:/computer thinking and practicie/C++learning/systemtest/build",
+  "command": "d:\\mingw64\\bin\\g++.exe  @CMakeFiles/System.dir/includes_CXX.rsp -g -o CMakeFiles\\System.dir\\execution\\boss.cpp.obj -c \"D:\\computer thinking and practicie\\C++learning\\systemtest\\execution\\boss.cpp\"",
+  "file": "D:/computer thinking and practicie/C++learning/systemtest/execution/boss.cpp",
+  "output": "CMakeFiles/System.dir/execution/boss.cpp.obj"
+},
+{
+  "directory": "D:/computer thinking and practicie/C++learning/systemtest/build",
+  "command": "d:\\mingw64\\bin\\g++.exe  @CMakeFiles/System.dir/includes_CXX.rsp -g -o CMakeFiles\\System.dir\\execution\\employee.cpp.obj -c \"D:\\computer thinking and practicie\\C++learning\\systemtest\\execution\\employee.cpp\"",
+  "file": "D:/computer thinking and practicie/C++learning/systemtest/execution/employee.cpp",
+  "output": "CMakeFiles/System.dir/execution/employee.cpp.obj"
+},
+{
+  "directory": "D:/computer thinking and practicie/C++learning/systemtest/build",
+  "command": "d:\\mingw64\\bin\\g++.exe  @CMakeFiles/System.dir/includes_CXX.rsp -g -o CMakeFiles\\System.dir\\execution\\manager.cpp.obj -c \"D:\\computer thinking and practicie\\C++learning\\systemtest\\execution\\manager.cpp\"",
+  "file": "D:/computer thinking and practicie/C++learning/systemtest/execution/manager.cpp",
+  "output": "CMakeFiles/System.dir/execution/manager.cpp.obj"
+},
+{
+  "directory": "D:/computer thinking and practicie/C++learning/systemtest/build",
+  "command": "d:\\mingw64\\bin\\g++.exe  @CMakeFiles/System.dir/includes_CXX.rsp -g -o CMakeFiles\\System.dir\\execution\\workerManager.cpp.obj -c \"D:\\computer thinking and practicie\\C++learning\\systemtest\\execution\\workerManager.cpp\"",
+  "file": "D:/computer thinking and practicie/C++learning/systemtest/execution/workerManager.cpp",
+  "output": "CMakeFiles/System.dir/execution/workerManager.cpp.obj"
+}
+]

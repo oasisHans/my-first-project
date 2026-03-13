@@ -1,0 +1,3 @@
+D:/computer thinking and practicie/C++learning/systemtest/build/CMakeFiles/System.dir
+D:/computer thinking and practicie/C++learning/systemtest/build/CMakeFiles/edit_cache.dir
+D:/computer thinking and practicie/C++learning/systemtest/build/CMakeFiles/rebuild_cache.dir
